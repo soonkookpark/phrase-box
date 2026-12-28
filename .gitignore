@@ -1,0 +1,9 @@
+node_modules/
+__pycache__/
+.DS_Store
+*.log
+work/
+bin/
+obj/
+src/bin/
+src/obj/
